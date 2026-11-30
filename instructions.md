@@ -6,9 +6,22 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
-In this lab, you audit a teammate's SilverTrust project — and they audit yours. Neither of you has built the other's system, which is exactly the point. An external reviewer catches things that builders miss. Fresh eyes see gaps that familiarity hides.
+In this lab, you audit a teammate's Project 3 — and they audit yours. Neither of you has built the other's system, which is exactly the point. An external reviewer catches things that builders miss. Fresh eyes see gaps that familiarity hides.
 
 This lab pairs with the self-audit lab. You should complete your own self-audit first. The peer audit tests whether an independent reviewer reaches the same conclusions — and surfaces the differences when they don't.
+
+## Core path
+
+1. Complete **What you exchange**.
+2. Complete **Ground rules**.
+3. Complete **CFU checkpoints**.
+4. Complete **1. Recognize**.
+5. Complete **2. Probe**.
+6. Complete **3. Map roles**.
+7. Complete **4. Find the gaps**.
+8. Complete **5. Debrief**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
 
 ## Lesson alignment
 
@@ -185,3 +198,50 @@ Take one **Significant** or **Blocking** finding from your audit report and draf
 - What evidence would you need to verify it is closed?
 
 Keep this to half a page. The goal is to move from "here is a problem" to "here is a plan" — which is what a client actually needs.
+
+---
+
+## Submission Guidelines
+
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
